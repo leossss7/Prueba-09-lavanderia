@@ -1,19 +1,4 @@
-# 🧺 API REST - Lavandería
 
-API REST desarrollada con NestJS, Drizzle ORM y PostgreSQL para la gestión de clientes, servicios y órdenes de una lavandería.
-
-## 🛠️ Tecnologías
-
-* **Framework:** NestJS
-* **ORM:** Drizzle ORM
-* **Base de datos:** PostgreSQL
-* **Documentación:** Swagger
-
-## ⚙️ Configuración e Instalación
-
-1. **Instalar dependencias:**
-   ```bash
-   pnpm install
 
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
